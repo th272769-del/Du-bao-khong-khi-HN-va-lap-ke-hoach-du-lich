@@ -1,0 +1,6 @@
+id,name,category,latitude,longitude,source,osm_type,osm_id
+hoan-kiem-lake,Hồ Hoàn Kiếm,Cảnh quan,21.0288313,105.8525357,OpenStreetMap,relation,198437
+temple-of-literature,Văn Miếu – Quốc Tử Giám,Di tích lịch sử,21.0287903,105.8359533,OpenStreetMap,way,1582902103
+thang-long-citadel,Hoàng thành Thăng Long,Di sản văn hóa,21.0362755,105.8403017,OpenStreetMap,way,1582902152
+ho-chi-minh-mausoleum,Lăng Chủ tịch Hồ Chí Minh,Di tích lịch sử,21.0367831,105.8346888,OpenStreetMap,way,37625751
+hanoi-opera-house,Nhà hát Lớn Hà Nội,Văn hóa – kiến trúc,21.0242022,105.8578344,OpenStreetMap,way,37933050

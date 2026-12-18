@@ -1,0 +1,12 @@
+**/.venv/
+**/node_modules/
+**/dist/
+**/__pycache__/
+*.py[cod]
+**/demo-stdout.log
+**/demo-stderr.log
+**/.env
+**/.env.*
+!**/.env.example
+/du_bao_HN_giao_dien_tinh_gon/
+/$out/
